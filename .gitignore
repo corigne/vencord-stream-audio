@@ -1,0 +1,8 @@
+.work.lock
+dist/
+node_modules/
+.source-backups/
+tsconfig.json
+/README.local.md
+/ROADMAP.md
+/experiments/

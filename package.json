@@ -1,0 +1,17 @@
+{
+    "name": "vencord-stream-audio",
+    "version": "0.1.0",
+    "private": true,
+    "license": "GPL-3.0-or-later",
+    "scripts": {
+        "test": "node --test tests/*.test.mjs",
+        "check": "node tools/manage.mjs check",
+        "build": "node tools/manage.mjs build",
+        "update:upstream": "node tools/manage.mjs update",
+        "manage": "node tools/manage.mjs",
+        "status": "node tools/manage.mjs status"
+    },
+    "engines": {
+        "node": ">=22"
+    }
+}
